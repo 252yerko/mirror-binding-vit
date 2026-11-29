@@ -110,7 +110,7 @@ For each experiment, the decision rule (and, from 7 October on, my own predictio
 | 332f | 21 Nov, 10:03 | Same: "upper" far background (**50–56**) | same | 51.65 | ✅ |
 | 332g | 21 Nov, 10:03 | Same: mirror-sensitivity ratio d(←→)/d(↑↓) **> 1** | same | 8.13 | ✅ |
 | 332h | 21 Nov, 10:03 | Same: ratio in **[4, 7]** | same | 8.13 | ❌ |
-| 332i | 21 Nov, 10:03 | Rule R1 of osf.io/dt938: **"axes swap"** | rule R1 | "axes swap" | ✅ |
+| 332i | 21 Nov, 10:03 | Rule R1 of osf.io/dt938: **"axes swap"**, 75% confident | rule R1 | "axes swap" | ✅ |
 
 Original wording of #33 (Russian, verbatim): «МАЕ: как 0,6-0,75. я считаю так потому что она закрывает 75% кусочков картинки и есть должна дорисовать пиксель закрытых кусочков. я уверен на 70%. I-JEPA: будет примерно 0.5-0.65. тоесть ближе к CLIP чем к случайной сети. потому что он часто смотрит стороны как кошка как. тоесть анализирует стороны и смотрит. уверен я на 85%».
 *Translation:* "MAE: 0.6–0.75, because it masks 75% of the patches and has to redraw the pixels of the hidden ones; 70% sure. I-JEPA: about 0.5–0.65, closer to CLIP than to a random network, because it looks at the sides and analyses them; 85% sure."
