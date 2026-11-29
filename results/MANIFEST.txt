@@ -236,3 +236,15 @@
 2026-11-29 07:11 UTC  e4fec89327fb  e_measure_full_c67_c7_s3_log.txt
 2026-11-29 07:11 UTC  e6660a49c028  t_scenes_log.txt
 2026-11-29 07:11 UTC  f8dbc776365a  e_measure_full_c8_s3.csv
+2026-11-29 07:53 UTC  12a26616061d  e_full_c8_s3_log.txt
+2026-11-29 07:53 UTC  26ce7679176e  e_full_c6_s1_log.txt
+2026-11-29 07:53 UTC  3b67552fe4ab  e_full_c7_s1_log.txt
+2026-11-29 07:53 UTC  409d8295e2aa  e_full_c6_s2_log.txt
+2026-11-29 07:53 UTC  4d67c5d3de93  e_full_c8_s2_log.txt
+2026-11-29 07:53 UTC  5f01ed835133  probe_fold_scores.npz
+2026-11-29 07:53 UTC  84ad8f3691cb  e_full_c7_s3_log.txt
+2026-11-29 07:53 UTC  ad4517f87074  e_full_c7_s2_log.txt
+2026-11-29 07:53 UTC  cff95123065c  e_full_c8_s0_log.txt
+2026-11-29 07:53 UTC  e405dda6ecd4  e_full_c6_s3_log.txt
+2026-11-29 07:53 UTC  ee4c0b3418e5  e_full_c8_s1_log.txt
+2026-11-29 07:53 UTC  f6e11b58b800  probe_fold_clip_scores.npz

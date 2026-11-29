@@ -16,3 +16,4 @@ _to_delete/
 !results/
 !results/*.csv
 !results/*_log.txt
+!results/*.npz

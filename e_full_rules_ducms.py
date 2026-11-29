@@ -1,6 +1,8 @@
 import csv, math, itertools
 from scipy import stats
-D="/mnt/user-data/uploads/Desktop/binding-vit/"
+import os, sys
+# folder with e_measure_full_c{1,2,3}_s{0..3}.csv (first argument; default: results/ of this repository)
+D=os.path.join(sys.argv[1] if len(sys.argv)>1 else "results", "")
 def load(c,s):
     rows=list(csv.DictReader(open(D+f"e_measure_full_c{c}_s{s}.csv")))
     return rows

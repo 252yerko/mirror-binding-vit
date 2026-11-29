@@ -160,11 +160,21 @@ python e_measure.py --cond 2 --seed 0                  # pilot: measures of ever
 python e_prep_kaggle.py --data <ImageNet-100 folder>   # pack ImageNet-100 once (on Kaggle)
 python e_train_kaggle.py --cond 1 --seed 0             # ViT-Tiny from scratch on ImageNet-100, conditions 1–3 (~3.6 h each on a T4)
 bash run_measure_ducms.sh                              # measures of all 12 trainings (e_measure_full.py; ~9 min each)
-python e_full_rules_ducms.py                           # rules H1, H2, H4 (set the folder with the CSVs at the top of the file)
-python e_train_kaggle_c67.py --cond 6 --seed 0         # ordered / unordered image pairs (conditions 6, 7; ~5.7 h each on a T4); kaggle_cell_c67.py runs both on Kaggle
+python e_full_rules_ducms.py results                   # rules H1, H2, H4 (argument: folder with the CSVs; default results/)
+python e_train_kaggle_c67.py --cond 6 --seed 0         # ordered / unordered image pairs (conditions 6, 7; ~5.0–5.7 h each on a T4); kaggle_cell_c67.py runs both on Kaggle
+bash run_measure_c67_s3.sh                             # measures of the pair study (seed 3; seeds 0–2 the same way) and rule H3′
+(cd results && python ../h3p_rules.py)                 # rule H3′ from the CSVs in results/
+python t_scenes.py --make                              # transposed scenes -> data_v2T/ (OSF dt938)
+python t_scenes.py --run                               # rule T1: four pretrained ViTs, original vs. transposed scenes (~1–2 h)
+python make_r8.py e_train_kaggle.py e_train_kaggle_r8.py   # builds the condition-8 trainer (photos rotated by 90°) by six exact replacements
+python e_train_kaggle_r8.py --cond 8 --seed 0          # ViT-Tiny on rotated photos (~3.7 h on a T4); kaggle_cell_r8.py runs it on Kaggle
+bash run_measure_r8.sh                                 # measures of the four trainings of condition 8, then rule R1
+python r8_rules.py --dir results --logs results        # rule R1 from results/ (the training logs e_full_c8_s*_log.txt are there)
 python figure1.py                                      # Figure 1
-python figures_paper.py --res results --work <folder> --out figures/paper  # Figures 1–4 of the paper (<folder>: where probe_fold.py saved its .npz files)
+python figures_paper.py --res results --work results --out figures/paper  # Figures 1–4 of the paper (the .npz files of probe_fold.py are in results/)
 ```
+
+**Checking the verdicts from this repository alone (no GPU, no data download; about 2 min).** The measurements behind the training studies are in `results/` together with every training log, so the registered rules can be rerun on any machine with Python, NumPy, SciPy and Matplotlib: `(cd results && python ../h3p_rules.py)` reproduces `h3p_rules_log.txt`, `python r8_rules.py --dir results --logs results` reproduces `r8_rules_log.txt`, `(cd results && python ../e_full_rules_ducms.py .)` reproduces `e_full_rules_ducms_log.txt`, and `figures_paper.py` (above) redraws Figures 1–4 and checks the plotted numbers. The md5 prefix of every file in `results/` is in `results/MANIFEST.txt`.
 
 Each script's header (in Russian) explains what it tests, the decision rule and its built-in checks; English versions of the rules are in [`PREDICTIONS_AND_RULES.md`](PREDICTIONS_AND_RULES.md). Activations and generated images are not stored in the repository; the scripts recreate them. The original outputs (small CSVs and logs) are in [`results/`](results/).
 
@@ -205,6 +215,7 @@ Each script's header (in Russian) explains what it tests, the decision rule and 
 | `e_prep_kaggle.py`, `e_train_kaggle.py`, `e_measure_full.py` | Training study (OSF ducms): ImageNet-100 packed once; ViT-Tiny trained from scratch on Kaggle; measures of every checkpoint (probes on far background and CLS, mirror sensitivity, mirror pairs of heads, equivariance) |
 | `run_measure_ducms.sh`, `e_full_rules_ducms.py` | Measures of the 12 trainings of conditions 1–3; the rules H1, H2 and H4 |
 | `e_train_kaggle_c67.py`, `e_measure_full_c67.py`, `kaggle_cell_c67.py` | Ordered vs. unordered image pairs (OSF pxaz4): training with two output heads, the same measures, and the Kaggle cell that embeds the training code and checks its md5 |
+| `make_r8.py`, `e_train_kaggle_r8.py`, `kaggle_cell_r8.py`, `run_measure_r8.sh` | Rotated photographs (OSF dt938, finding 22): builds the condition-8 trainer from the registered `e_train_kaggle.py` by six exact replacements, trains on Kaggle, measures; md5 as in the registration |
 | `t_scenes.py` | Transposed scenes and the same probes in four pretrained ViTs (OSF dt938, finding 21) |
 | `r8_rules.py`, `h3p_rules.py` | Decision rules R1 (photos rotated by 90°, finding 22) and H3′ (ordered vs. unordered pairs, finding 20), with the checks of the logs and the scored predictions |
 | `run_measure_c67_s3.sh`, `kaggle_cell_c67_s12.py`, `kaggle_cell_c67_s3.py` | Measures and Kaggle cells for seeds 1–3 of the pair study |
