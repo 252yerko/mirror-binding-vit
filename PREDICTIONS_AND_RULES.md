@@ -8,7 +8,7 @@ For each experiment, the decision rule (and, from 7 October on, my own predictio
 
 ## 1. My predictions (scored by a rule fixed before the run)
 
-**Score so far: 34 hits out of 79 resolved.**
+**Score so far: 47 hits out of 93 resolved.**
 
 | # | Written (Almaty, UTC+5) | Prediction | Scoring rule | Result | Hit? |
 |---|---|---|---|---|---|
@@ -96,12 +96,21 @@ For each experiment, the decision rule (and, from 7 October on, my own predictio
 | 293c | 19 Nov, 13:46 | Random networks: K ≈ 0 | withdrawn before the registration: its outcome had been seen in a code test | mean −0.015 [−0.023, −0.008] | withdrawn |
 | 293d | 19 Nov, 13:46 | Q2 **"association"** (ρ(K, R) > 0, one-sided p < 0.05), 55% confident | rule Q2 of osf.io/syevu | "not shown" (p = 0.55) | ❌ |
 | 293e | 19 Nov, 13:46 | ρ(K, R) **+0.20 to +0.60** (about +0.4) | point value rounded to 0.01 | −0.03 | ❌ |
-| 304a | 19 Nov, 23:37 | Ordered vs. unordered pairs: H3′ overall **"confirmed"**, 88% confident | rule H3′ of osf.io/pxaz4 | after seeds 1–3 | pending |
-| 304b | 19 Nov, 23:37 | H3′ on CLS **"confirmed"**, 85% confident | same | after seeds 1–3 | pending |
-| 304c | 19 Nov, 23:37 | H3′ on the far background **"confirmed"**, 70% confident | same | after seeds 1–3 | pending |
+| 304a | 19 Nov, 23:37 | Ordered vs. unordered pairs: H3′ overall **"confirmed"**, 88% confident | rule H3′ of osf.io/pxaz4 | confirmed (rule H3′ of osf.io/pxaz4, 4 seeds per condition) | ✅ |
+| 304b | 19 Nov, 23:37 | H3′ on CLS **"confirmed"**, 85% confident | same | confirmed (rule H3′ of osf.io/pxaz4, 4 seeds per condition) | ✅ |
+| 304c | 19 Nov, 23:37 | H3′ on the far background **"confirmed"**, 70% confident | same | confirmed (rule H3′ of osf.io/pxaz4, 4 seeds per condition) | ✅ |
 | 304d | 19 Nov, 23:37 | **Both conditions pass the gate**, about 50% confident | gate of osf.io/pxaz4 (r ≥ 20% for each condition, seed 0, epoch 40) | 55.92% and 45.33% | ✅ |
-| 304e | 19 Nov, 23:37 | "Left" on the far background, ordered pair (mean of 4 seeds): **65–85%** | point value rounded to 0.01 inside the range | after seeds 1–3 | pending |
-| 304f | 19 Nov, 23:37 | "Left" on the far background, unordered pair (mean of 4 seeds): **50–55%** | same | after seeds 1–3 | pending |
+| 304e | 19 Nov, 23:37 | "Left" on the far background, ordered pair (mean of 4 seeds): **65–85%** | point value rounded to 0.01 inside the range | 80.39 | ✅ |
+| 304f | 19 Nov, 23:37 | "Left" on the far background, unordered pair (mean of 4 seeds): **50–55%** | same | 50.97 | ✅ |
+| 332a | 21 Nov, 10:03 | Transposed scenes: verdict **"network property"** in all 4 networks, 85% confident | rule T1 of osf.io/dt938 | 4 of 4 | ✅ |
+| 332b | 21 Nov, 10:03 | DINO gap on transposed scenes about +18 pp (**15–22**) | point value rounded to 0.1 | 17.5 | ✅ |
+| 332c | 21 Nov, 10:03 | CLIP gap on transposed scenes about +9 pp (**5–12**) | same | 8.8 | ✅ |
+| 332d | 21 Nov, 10:03 | Overall verdict **"network property"** | rule T1 | "network property" | ✅ |
+| 332e | 21 Nov, 10:03 | Photos rotated by 90° (ViT-Tiny): "left" far background, mean of 4 seeds, about 84% (**75–88**) | point value rounded to 0.1 | 83.99 | ✅ |
+| 332f | 21 Nov, 10:03 | Same: "upper" far background (**50–56**) | same | 51.65 | ✅ |
+| 332g | 21 Nov, 10:03 | Same: mirror-sensitivity ratio d(←→)/d(↑↓) **> 1** | same | 8.13 | ✅ |
+| 332h | 21 Nov, 10:03 | Same: ratio in **[4, 7]** | same | 8.13 | ❌ |
+| 332i | 21 Nov, 10:03 | Rule R1 of osf.io/dt938: **"the axes change"** | rule R1 | "the axes change" | ✅ |
 
 Original wording of #33 (Russian, verbatim): «МАЕ: как 0,6-0,75. я считаю так потому что она закрывает 75% кусочков картинки и есть должна дорисовать пиксель закрытых кусочков. я уверен на 70%. I-JEPA: будет примерно 0.5-0.65. тоесть ближе к CLIP чем к случайной сети. потому что он часто смотрит стороны как кошка как. тоесть анализирует стороны и смотрит. уверен я на 85%».
 *Translation:* "MAE: 0.6–0.75, because it masks 75% of the patches and has to redraw the pixels of the hidden ones; 70% sure. I-JEPA: about 0.5–0.65, closer to CLIP than to a random network, because it looks at the sides and analyses them; 85% sure."
@@ -325,6 +334,6 @@ Controls: three random-weight DINO networks (seeds 0, 1, 2) through the full pro
 **Ordered vs. unordered image pairs** (`e_train_kaggle_c67.py`, `e_measure_full_c67.py`; rules written 19 Nov before the code; registered on OSF 20 Nov 00:05 (19 Nov 19:05:59 UTC), [osf.io/pxaz4](https://osf.io/pxaz4); code md5 e_train_kaggle_c67.py 8ac2057ff0dc3babfe8025fa745aaea0, e_measure_full_c67.py cf5aa24cf2b3e75f4690fd1b6516e0a4). Two ImageNet-100 photos side by side; one 200-unit output = head A + head B on CLS; condition 6 "ordered pair" (A → left class, B → right class), condition 7 "unordered pair" (both heads ½ / ½ on the two classes); seeds 0–3; the recipe of osf.io/ducms.
 - Gate: r = share of (validation collage, half) pairs in which the class of that half is in the top 2 of ½·(softmax A + softmax B); r ≥ 20% for each condition at epoch 40 of seed 0. If either condition fails, seeds 1–3 are not run for either.
 - H3′ (same form as H3 above), per readout: "left" of each seed of condition 6 above each seed of condition 7, by more than 3 pp and by more than the difference in "upper"; overall "confirmed" if confirmed for at least one readout. Probes are computed only after all 8 trainings.
-→ Gate: r = 55.92% (condition 6) and 45.33% (condition 7) → passed by both. Reported, not part of the rules: head A → left class 55.26% (condition 6) and 29.32% (condition 7); after the halves are exchanged, head A → new left class 55.20% and 30.32%. Deviation: 5.70 GPU hours per training instead of the estimated 3.6 (no rule depends on it). H3′: pending.
+→ Gate: r = 55.92% (condition 6) and 45.33% (condition 7) → passed by both. Reported, not part of the rules: head A → left class 55.26% (condition 6) and 29.32% (condition 7); after the halves are exchanged, head A → new left class 55.20% and 30.32%. Deviation: 5.70 GPU hours per training instead of the estimated 3.6 (no rule depends on it). H3′ (all four seeds, measured 29 Nov): **confirmed**, far background "left" 80.39 (condition 6) against 50.97 (condition 7), difference +29.42 pp, "upper" −2.59 pp; CLS +29.29 and −6.15 pp (`results/h3p_rules_log.txt`).
 
 **Negative result kept:** a non-linear (MLP) probe, set up in advance (5 Oct), was weaker than the linear probe on every layer, so it cannot answer whether information disappears or only stops being linearly readable. Its settings were not tuned on DINO's results. (In the registered decomposition experiment, #130, a tuned MLP met the validity condition in CLIP and DeiT III and kept the gap there.)
