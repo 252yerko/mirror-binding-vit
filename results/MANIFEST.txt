@@ -248,3 +248,4 @@
 2026-11-29 07:53 UTC  e405dda6ecd4  e_full_c6_s3_log.txt
 2026-11-29 07:53 UTC  ee4c0b3418e5  e_full_c8_s1_log.txt
 2026-11-29 07:53 UTC  f6e11b58b800  probe_fold_clip_scores.npz
+2026-11-29 07:58 UTC  19a05bf1d75f  figure5_log.txt
