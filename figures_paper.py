@@ -123,7 +123,7 @@ fig, axs = plt.subplots(1, 2, figsize=(WIDTH, 2.4))
 for ax, data, rnd, ylab, ref, lt, ttl in (
         (axs[0], A1, rand_ratio, r"mirror sensitivity  $d_{\leftrightarrow}/d_{\updownarrow}$ (CLS)", 1.0, "a",
          "Mirror sensitivity across layers"),
-        (axs[1], B1, rand_D, r"side-specific loss $D$ (pp, CLS)", 0.0, "b", "Loss of the side across layers")):
+        (axs[1], B1, rand_D, r"side-specific loss $D_\mathrm{fold}$ (pp, CLS)", 0.0, "b", "Loss of the side across layers")):
     ax.fill_between(L, rnd.min(0), rnd.max(0), color=GRAY, alpha=0.35, lw=0, label="random-init (6)")
     ax.axhline(ref, color=INK2, lw=0.6, ls=(0, (3, 3)))
     for name, col in (("DINO", BLUE), ("CLIP", ORANGE)):
@@ -302,7 +302,7 @@ ax.set_xticks([0, 0.5, 1, 2, 2.55])
 ax.set_xticklabels(["6 right-\nward", "random\n6", "6 left-\nward", "random\n12", "all\n12"])
 ax.set_xlabel("heads replaced (DeiT III)")
 ax.set_ylabel(r'$\Delta$ "left" (pp)')
-letter(ax, "d", "DeiT III: one vs. both heads of every pair")
+letter(ax, "d", "DeiT III: one vs. both heads of six disjoint pairs")
 grid(ax, "y")
 print(f"  DeiT III: правые {float(q[sets[0][1]]['dleft']) * 100:+.2f}, левые {float(q[sets[1][1]]['dleft']) * 100:+.2f}, "
       f"все 12 {float(q[sets[2][1]]['dleft']) * 100:+.2f} (README +4.83 / +2.90 / +0.47); "
