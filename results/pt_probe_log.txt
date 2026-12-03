@@ -1,0 +1,150 @@
+=== PT, пробы   2026-12-03 14:30:02
+Пар «сеть × набор» к расчёту: 97 (процессов 4)
+  группы data_A_up (патч 16): проверки 2 и 9 ✅
+  группы data_A_left (патч 16): проверки 2 и 9 ✅
+  группы data_A_left (патч 14): проверки 2 и 9 ✅
+  группы data_A_up (патч 14): проверки 2 и 9 ✅
+  группы data_v2 (патч 16): проверки 2 и 9 ✅
+  clip_b × data_A_up: CLS|upper 84.4  R0|upper 83.7  R3|upper 84.5  R1|upper 79.7  TW0|upper 93.9  TW3|upper 99.2  UN0|upper 69.8  UN3|upper 58.6   предупр. 0  (667.5 с)
+  clip_b × data_A_left: CLS|left 76.6  R0|left 73.1  R3|left 78.8  R1|left 75.8  TW0|left 84.3  TW3|left 99.1  UN0|left 62.6  UN3|left 55.9   предупр. 0  (670.0 с)
+  clip_b_rand0 × data_A_left: CLS|left 50.2  R0|left 50.0  R3|left 50.0  R1|left 49.4  TW0|left 50.6  TW3|left 97.7  UN0|left 49.6  UN3|left 49.9   предупр. 0  (851.3 с)
+  clip_b_rand0 × data_A_up: CLS|upper 52.1  R0|upper 52.2  R3|upper 49.9  R1|upper 50.0  TW0|upper 52.2  TW3|upper 98.0  UN0|upper 49.7  UN3|upper 50.0   предупр. 0  (862.2 с)
+  dino_b_rand0 × data_A_left: CLS|left 50.9  R0|left 50.2  R3|left 49.9  R1|left 49.5  TW0|left 50.3  TW3|left 98.2  UN0|left 50.0  UN3|left 50.0   предупр. 0  (594.4 с)
+  dino_b_rand0 × data_A_up: CLS|upper 52.1  R0|upper 51.1  R3|upper 51.1  R1|upper 50.3  TW0|upper 53.6  TW3|upper 98.3  UN0|upper 49.7  UN3|upper 50.3   предупр. 0  (734.9 с)
+  dino_b × data_A_up: CLS|upper 94.9  R0|upper 94.2  R3|upper 91.3  R1|upper 88.2  TW0|upper 96.2  TW3|upper 99.4  UN0|upper 76.8  UN3|upper 60.4   предупр. 0  (1129.7 с)
+  dino_b × data_A_left: CLS|left 74.3  R0|left 74.0  R3|left 86.7  R1|left 85.1  TW0|left 76.0  TW3|left 99.1  UN0|left 56.7  UN3|left 54.8   предупр. 0  (1134.5 с)
+  dinov2_b × data_A_left: CLS|left 78.0  R0|left 72.6  R3|left 75.2  R1|left 72.7  TW0|left 75.4  TW3|left 92.5  UN0|left 57.3  UN3|left 52.8   предупр. 0  (937.7 с)
+  dinov2_b × data_A_up: CLS|upper 89.0  R0|upper 83.3  R3|upper 78.0  R1|upper 73.3  TW0|upper 89.3  TW3|upper 94.7  UN0|upper 69.1  UN3|upper 55.5   предупр. 0  (899.9 с)
+  dinov2_b_rand0 × data_A_left: CLS|left 50.3  R0|left 50.0  R3|left 50.1  R1|left 49.9  TW0|left 50.0  TW3|left 91.7  UN0|left 50.0  UN3|left 50.0   предупр. 0  (1323.3 с)
+  dinov2_b_rand0 × data_A_up: CLS|upper 50.0  R0|upper 50.0  R3|upper 50.3  R1|upper 49.7  TW0|upper 49.6  TW3|upper 91.7  UN0|upper 50.0  UN3|upper 50.0   предупр. 0  (1365.2 с)
+  dinov2reg_b × data_A_up: CLS|upper 89.1  R0|upper 85.2  R3|upper 79.2  R1|upper 73.1  TW0|upper 89.0  TW3|upper 93.7  UN0|upper 70.7  UN3|upper 55.5   предупр. 0  (1127.5 с)
+  tiny_c1_s0 × data_v2: CLS|left 51.1  R0|left 51.9  CLS|upper 85.5  R0|upper 85.8   предупр. 0  (14.7 с)
+  dinov2reg_b × data_A_left: CLS|left 73.2  R0|left 72.7  R3|left 75.4  R1|left 73.6  TW0|left 74.2  TW3|left 92.9  UN0|left 56.1  UN3|left 51.2   предупр. 0  (1292.0 с)
+  tiny_c1_s0 × data_A_up: CLS|upper 96.0  R0|upper 96.6  R3|upper 93.2  TW0|upper 97.1  TW3|upper 98.9  UN0|upper 88.5  UN3|upper 70.9   предупр. 0  (141.0 с)
+  tiny_c1_s1 × data_v2: CLS|left 51.3  R0|left 52.2  CLS|upper 85.5  R0|upper 86.0   предупр. 0  (12.4 с)
+  tiny_c1_s0 × data_A_left: CLS|left 50.8  R0|left 52.3  R3|left 57.4  TW0|left 54.6  TW3|left 98.7  UN0|left 51.1  UN3|left 50.3   предупр. 0  (250.1 с)
+  tiny_c1_s1 × data_A_up: CLS|upper 95.9  R0|upper 96.9  R3|upper 93.4  TW0|upper 97.6  TW3|upper 98.9  UN0|upper 91.7  UN3|upper 75.4   предупр. 0  (120.0 с)
+  tiny_c1_s2 × data_v2: CLS|left 51.7  R0|left 52.0  CLS|upper 84.5  R0|upper 86.3   предупр. 0  (3.6 с)
+  tiny_c1_s1 × data_A_left: CLS|left 50.8  R0|left 51.8  R3|left 59.3  TW0|left 54.2  TW3|left 98.9  UN0|left 51.3  UN3|left 50.4   предупр. 0  (203.6 с)
+  tiny_c1_s2 × data_A_up: CLS|upper 95.8  R0|upper 96.8  R3|upper 94.4  TW0|upper 96.9  TW3|upper 98.7  UN0|upper 84.1  UN3|upper 66.2   предупр. 0  (124.7 с)
+  tiny_c1_s3 × data_v2: CLS|left 50.6  R0|left 53.4  CLS|upper 84.7  R0|upper 85.9   предупр. 0  (7.9 с)
+  tiny_c1_s2 × data_A_left: CLS|left 51.7  R0|left 52.2  R3|left 57.9  TW0|left 53.1  TW3|left 98.7  UN0|left 51.0  UN3|left 50.0   предупр. 0  (242.0 с)
+  tiny_c1_s3 × data_A_left: CLS|left 53.0  R0|left 54.4  R3|left 60.0  TW0|left 56.0  TW3|left 98.6  UN0|left 51.0  UN3|left 50.2   предупр. 0  (160.2 с)
+  tiny_c2_s0 × data_v2: CLS|left 51.3  R0|left 52.3  CLS|upper 84.5  R0|upper 86.0   предупр. 0  (5.5 с)
+  tiny_c1_s3 × data_A_up: CLS|upper 95.3  R0|upper 96.3  R3|upper 93.6  TW0|upper 98.0  TW3|upper 98.7  UN0|upper 90.0  UN3|upper 73.5   предупр. 0  (101.5 с)
+  dinov2reg_b_rand0 × data_A_left: CLS|left 50.6  R0|left 50.0  R3|left 50.2  R1|left 50.5  TW0|left 50.1  TW3|left 91.7  UN0|left 50.0  UN3|left 50.0   предупр. 0  (1325.2 с)
+  tiny_c2_s1 × data_v2: CLS|left 50.9  R0|left 51.5  CLS|upper 84.7  R0|upper 86.6   предупр. 0  (7.9 с)
+  dinov2reg_b_rand0 × data_A_up: CLS|upper 50.5  R0|upper 50.0  R3|upper 50.2  R1|upper 50.3  TW0|upper 49.8  TW3|upper 91.8  UN0|upper 50.0  UN3|upper 50.0   предупр. 0  (1298.2 с)
+  tiny_c2_s0 × data_A_up: CLS|upper 95.5  R0|upper 96.3  R3|upper 93.8  TW0|upper 97.9  TW3|upper 98.8  UN0|upper 85.8  UN3|upper 68.8   предупр. 0  (125.5 с)
+  tiny_c2_s2 × data_v2: CLS|left 51.4  R0|left 51.7  CLS|upper 85.4  R0|upper 86.3   предупр. 0  (6.5 с)
+  tiny_c2_s1 × data_A_up: CLS|upper 95.4  R0|upper 96.7  R3|upper 94.1  TW0|upper 98.0  TW3|upper 99.1  UN0|upper 90.0  UN3|upper 71.3   предупр. 0  (113.5 с)
+  tiny_c2_s0 × data_A_left: CLS|left 52.1  R0|left 52.1  R3|left 57.8  TW0|left 53.5  TW3|left 98.8  UN0|left 50.8  UN3|left 50.2   предупр. 0  (254.4 с)
+  tiny_c2_s3 × data_v2: CLS|left 50.5  R0|left 51.6  CLS|upper 85.2  R0|upper 85.0   предупр. 0  (5.8 с)
+  tiny_c2_s1 × data_A_left: CLS|left 51.2  R0|left 52.3  R3|left 60.0  TW0|left 54.1  TW3|left 98.6  UN0|left 50.4  UN3|left 50.2   предупр. 0  (229.9 с)
+  tiny_c2_s2 × data_A_up: CLS|upper 95.3  R0|upper 96.5  R3|upper 92.6  TW0|upper 97.5  TW3|upper 98.6  UN0|upper 86.8  UN3|upper 70.0   предупр. 0  (129.9 с)
+  tiny_c2_s2 × data_A_left: CLS|left 51.5  R0|left 51.2  R3|left 58.2  TW0|left 55.6  TW3|left 98.8  UN0|left 50.7  UN3|left 50.4   предупр. 0  (222.2 с)
+  tiny_c3_s0 × data_v2: CLS|left 50.5  R0|left 50.9  CLS|upper 52.5  R0|upper 51.1   предупр. 0  (12.1 с)
+  tiny_c2_s3 × data_A_left: CLS|left 51.7  R0|left 51.8  R3|left 60.0  TW0|left 54.3  TW3|left 99.0  UN0|left 51.3  UN3|left 50.1   предупр. 0  (211.6 с)
+  tiny_c2_s3 × data_A_up: CLS|upper 95.7  R0|upper 95.9  R3|upper 93.1  TW0|upper 97.8  TW3|upper 99.1  UN0|upper 87.5  UN3|upper 70.9   предупр. 0  (122.9 с)
+  tiny_c3_s1 × data_v2: CLS|left 50.5  R0|left 51.2  CLS|upper 51.3  R0|upper 53.2   предупр. 0  (7.3 с)
+  tiny_c3_s0 × data_A_up: CLS|upper 51.4  R0|upper 54.0  R3|upper 63.3  TW0|upper 55.5  TW3|upper 98.7  UN0|upper 51.9  UN3|upper 49.7   предупр. 0  (194.0 с)
+  tiny_c3_s0 × data_A_left: CLS|left 50.4  R0|left 51.7  R3|left 58.9  TW0|left 52.7  TW3|left 98.4  UN0|left 50.7  UN3|left 50.3   предупр. 0  (206.2 с)
+  tiny_c3_s2 × data_v2: CLS|left 50.6  R0|left 51.3  CLS|upper 51.3  R0|upper 52.1   предупр. 0  (5.9 с)
+  tiny_c3_s1 × data_A_left: CLS|left 52.6  R0|left 52.1  R3|left 60.5  TW0|left 52.5  TW3|left 98.9  UN0|left 51.2  UN3|left 50.2   предупр. 0  (221.1 с)
+  tiny_c3_s3 × data_v2: CLS|left 51.2  R0|left 50.9  CLS|upper 51.0  R0|upper 51.0   предупр. 0  (5.3 с)
+  tiny_c3_s1 × data_A_up: CLS|upper 52.7  R0|upper 53.3  R3|upper 62.0  TW0|upper 55.8  TW3|upper 98.9  UN0|upper 50.4  UN3|upper 50.8   предупр. 0  (232.4 с)
+  tiny_c3_s2 × data_A_up: CLS|upper 53.6  R0|upper 54.0  R3|upper 64.1  TW0|upper 54.6  TW3|upper 98.9  UN0|upper 50.8  UN3|upper 50.4   предупр. 0  (174.5 с)
+  tiny_c3_s2 × data_A_left: CLS|left 52.8  R0|left 54.0  R3|left 60.0  TW0|left 54.4  TW3|left 98.7  UN0|left 50.7  UN3|left 50.3   предупр. 0  (180.4 с)
+  tiny_c6_s0 × data_v2: CLS|left 79.3  R0|left 80.8  CLS|upper 75.2  R0|upper 75.7   предупр. 0  (5.0 с)
+  tiny_c6_s0 × data_A_left: CLS|left 94.6  R0|left 93.7  R3|left 94.5  TW0|left 93.1  TW3|left 98.5  UN0|left 88.8  UN3|left 84.0   предупр. 0  (98.8 с)
+  tiny_c6_s1 × data_v2: CLS|left 81.0  R0|left 78.8  CLS|upper 78.0  R0|upper 78.2   предупр. 0  (5.7 с)
+  tiny_c6_s0 × data_A_up: CLS|upper 92.1  R0|upper 89.0  R3|upper 88.9  TW0|upper 97.4  TW3|upper 98.6  UN0|upper 77.7  UN3|upper 68.7   предупр. 0  (107.2 с)
+  tiny_c3_s3 × data_A_left: CLS|left 51.8  R0|left 52.2  R3|left 56.3  TW0|left 53.0  TW3|left 98.8  UN0|left 50.3  UN3|left 49.8   предупр. 0  (195.2 с)
+  tiny_c6_s2 × data_v2: CLS|left 80.2  R0|left 81.4  CLS|upper 76.1  R0|upper 79.3   предупр. 0  (9.2 с)
+  tiny_c3_s3 × data_A_up: CLS|upper 52.2  R0|upper 52.8  R3|upper 58.9  TW0|upper 54.6  TW3|upper 98.8  UN0|upper 51.4  UN3|upper 50.8   предупр. 0  (203.8 с)
+  tiny_c6_s1 × data_A_left: CLS|left 95.2  R0|left 92.1  R3|left 95.2  TW0|left 92.6  TW3|left 98.7  UN0|left 85.8  UN3|left 84.5   предупр. 0  (93.3 с)
+  tiny_c6_s3 × data_v2: CLS|left 79.6  R0|left 80.7  CLS|upper 75.4  R0|upper 77.8   предупр. 0  (5.6 с)
+  tiny_c6_s1 × data_A_up: CLS|upper 92.8  R0|upper 89.8  R3|upper 89.5  TW0|upper 97.4  TW3|upper 99.0  UN0|upper 74.5  UN3|upper 66.2   предупр. 0  (132.7 с)
+  tiny_c6_s2 × data_A_left: CLS|left 94.6  R0|left 93.1  R3|left 95.0  TW0|left 93.0  TW3|left 98.7  UN0|left 87.6  UN3|left 86.3   предупр. 0  (108.2 с)
+  tiny_c7_s0 × data_v2: CLS|left 50.7  R0|left 51.7  CLS|upper 81.9  R0|upper 79.7   предупр. 0  (6.5 с)
+  tiny_c6_s3 × data_A_left: CLS|left 95.0  R0|left 93.2  R3|left 95.0  TW0|left 92.3  TW3|left 99.0  UN0|left 84.7  UN3|left 84.5   предупр. 0  (88.9 с)
+  tiny_c6_s2 × data_A_up: CLS|upper 92.8  R0|upper 91.8  R3|upper 89.3  TW0|upper 98.2  TW3|upper 99.1  UN0|upper 79.6  UN3|upper 69.4   предупр. 0  (163.3 с)
+  tiny_c7_s1 × data_v2: CLS|left 51.8  R0|left 51.1  CLS|upper 83.0  R0|upper 79.3   предупр. 0  (6.6 с)
+  tiny_c6_s3 × data_A_up: CLS|upper 92.4  R0|upper 89.7  R3|upper 87.4  TW0|upper 97.8  TW3|upper 99.1  UN0|upper 76.7  UN3|upper 65.3   предупр. 0  (117.9 с)
+  tiny_c7_s0 × data_A_up: CLS|upper 93.7  R0|upper 91.6  R3|upper 87.2  TW0|upper 96.8  TW3|upper 98.9  UN0|upper 79.6  UN3|upper 65.1   предупр. 0  (152.4 с)
+  tiny_c7_s0 × data_A_left: CLS|left 50.7  R0|left 50.0  R3|left 50.3  TW0|left 51.3  TW3|left 98.7  UN0|left 49.1  UN3|left 49.6   предупр. 0  (187.8 с)
+  tiny_c7_s2 × data_v2: CLS|left 50.2  R0|left 50.7  CLS|upper 82.4  R0|upper 81.6   предупр. 0  (4.6 с)
+  tiny_c7_s1 × data_A_up: CLS|upper 93.6  R0|upper 91.8  R3|upper 88.3  TW0|upper 96.6  TW3|upper 98.6  UN0|upper 79.0  UN3|upper 65.1   предупр. 0  (123.9 с)
+  tiny_c7_s3 × data_v2: CLS|left 50.1  R0|left 50.4  CLS|upper 82.0  R0|upper 80.9   предупр. 0  (6.5 с)
+  tiny_c7_s1 × data_A_left: CLS|left 52.0  R0|left 51.4  R3|left 52.4  TW0|left 53.6  TW3|left 98.8  UN0|left 50.3  UN3|left 50.1   предупр. 0  (198.4 с)
+  tiny_c7_s2 × data_A_up: CLS|upper 94.9  R0|upper 92.7  R3|upper 90.7  TW0|upper 97.7  TW3|upper 99.1  UN0|upper 84.1  UN3|upper 69.2   предупр. 0  (133.1 с)
+  tiny_c8_s0 × data_v2: CLS|left 84.3  R0|left 84.4  CLS|upper 51.6  R0|upper 51.6   предупр. 0  (7.4 с)
+  tiny_c7_s2 × data_A_left: CLS|left 50.1  R0|left 50.4  R3|left 50.5  TW0|left 51.5  TW3|left 98.7  UN0|left 50.4  UN3|left 50.1   предупр. 0  (188.5 с)
+  tiny_c7_s3 × data_A_up: CLS|upper 93.5  R0|upper 92.9  R3|upper 90.8  TW0|upper 98.0  TW3|upper 98.8  UN0|upper 80.5  UN3|upper 65.4   предупр. 0  (119.8 с)
+  tiny_c8_s1 × data_v2: CLS|left 84.2  R0|left 84.5  CLS|upper 49.6  R0|upper 51.0   предупр. 0  (6.2 с)
+  tiny_c7_s3 × data_A_left: CLS|left 50.2  R0|left 50.2  R3|left 50.5  TW0|left 51.4  TW3|left 99.1  UN0|left 50.9  UN3|left 50.6   предупр. 0  (188.9 с)
+  tiny_c8_s0 × data_A_left: CLS|left 95.7  R0|left 96.1  R3|left 92.6  TW0|left 97.5  TW3|left 98.6  UN0|left 85.3  UN3|left 69.2   предупр. 0  (170.5 с)
+  tiny_c8_s2 × data_v2: CLS|left 84.6  R0|left 85.3  CLS|upper 51.7  R0|upper 52.5   предупр. 0  (6.3 с)
+  tiny_c8_s1 × data_A_left: CLS|left 95.6  R0|left 96.2  R3|left 92.2  TW0|left 97.3  TW3|left 99.0  UN0|left 88.6  UN3|left 72.5   предупр. 0  (136.3 с)
+  tiny_c8_s2 × data_A_left: CLS|left 95.3  R0|left 95.8  R3|left 92.7  TW0|left 97.8  TW3|left 98.9  UN0|left 86.3  UN3|left 70.8   предупр. 0  (137.9 с)
+  tiny_c8_s3 × data_v2: CLS|left 83.0  R0|left 81.7  CLS|upper 51.6  R0|upper 51.4   предупр. 0  (5.0 с)
+  tiny_c8_s0 × data_A_up: CLS|upper 52.8  R0|upper 53.2  R3|upper 59.8  TW0|upper 55.9  TW3|upper 98.7  UN0|upper 50.1  UN3|upper 50.2   предупр. 0  (277.5 с)
+  tiny_c8_s1 × data_A_up: CLS|upper 52.0  R0|upper 50.7  R3|upper 57.1  TW0|upper 52.0  TW3|upper 98.7  UN0|upper 51.2  UN3|upper 49.5   предупр. 0  (230.8 с)
+  tiny_rand100 × data_v2: CLS|left 51.6  R0|left 50.7  CLS|upper 49.0  R0|upper 49.5   предупр. 0  (10.0 с)
+  tiny_c8_s2 × data_A_up: CLS|upper 53.4  R0|upper 53.3  R3|upper 57.5  TW0|upper 54.5  TW3|upper 99.0  UN0|upper 51.6  UN3|upper 50.3   предупр. 0  (233.8 с)
+  tiny_c8_s3 × data_A_left: CLS|left 94.3  R0|left 94.8  R3|left 90.5  TW0|left 96.9  TW3|left 98.3  UN0|left 86.6  UN3|left 71.5   предупр. 0  (122.3 с)
+  tiny_rand101 × data_v2: CLS|left 50.8  R0|left 50.6  CLS|upper 50.5  R0|upper 50.6   предупр. 0  (5.5 с)
+  tiny_c8_s3 × data_A_up: CLS|upper 52.3  R0|upper 53.3  R3|upper 58.0  TW0|upper 53.4  TW3|upper 98.7  UN0|upper 51.0  UN3|upper 50.0   предупр. 0  (214.1 с)
+  tiny_rand100 × data_A_left: CLS|left 49.4  R0|left 50.2  R3|left 50.1  TW0|left 49.2  TW3|left 96.6  UN0|left 50.2  UN3|left 50.0   предупр. 0  (294.4 с)
+  tiny_rand102 × data_v2: CLS|left 51.3  R0|left 51.5  CLS|upper 49.6  R0|upper 50.3   предупр. 0  (6.2 с)
+  tiny_rand101 × data_A_left: CLS|left 50.1  R0|left 49.2  R3|left 50.4  TW0|left 48.7  TW3|left 96.8  UN0|left 49.6  UN3|left 50.0   предупр. 0  (245.6 с)
+  tiny_rand100 × data_A_up: CLS|upper 51.3  R0|upper 50.7  R3|upper 50.9  TW0|upper 51.5  TW3|upper 96.7  UN0|upper 49.9  UN3|upper 49.9   предупр. 0  (298.3 с)
+  tiny_rand101 × data_A_up: CLS|upper 50.0  R0|upper 51.0  R3|upper 49.9  TW0|upper 51.8  TW3|upper 96.6  UN0|upper 50.1  UN3|upper 49.9   предупр. 0  (257.8 с)
+  tiny_rand102 × data_A_left: CLS|left 49.6  R0|left 49.5  R3|left 50.4  TW0|left 49.3  TW3|left 97.0  UN0|left 50.0  UN3|left 50.0   предупр. 0  (237.4 с)
+  tiny_rand102 × data_A_up: CLS|upper 50.3  R0|upper 50.2  R3|upper 49.6  TW0|upper 51.6  TW3|upper 96.8  UN0|upper 50.1  UN3|upper 50.1   предупр. 0  (181.2 с)
+
+================ СВОДКА ================
+Проверка 1 (L00 = ровно 50%, токены дальнего фона S = Sp до бита): ✅
+Проверка 4: предупреждений «обучение не сошлось»: 0;  проверка 5: PCA 32 объясняет не меньше 26.8% дисперсии
+Проверка 8 (TW3 ≥ 90% по обеим осям у обученных сетей): ✅
+Проверка 6 (data_v2: R0 и CLS = e_measure_full*.csv, эпоха 40 и случайные, ±0,5 п.п.): ✅
+
+Правило PT1 (ViT-Tiny, среднее по 4 зёрнам, M = 10 п.п.):
+  ViT-Tiny условие 1: L(R0) 52.7  L(R3) 58.6 [58.1; 59.2]  ΔL +5.90 [+5.11; +6.67]  U(R0) 96.7  U(R3) 93.7  g0 43.9 → g1 35.0  случайные L/U(R3): 50.1/50.9, 50.4/49.9, 50.4/49.6  → «малый прирост из мест (< M); «левый» читается»
+/Users/yernazar/Desktop/binding-vit/pt_probe.py:308: RuntimeWarning: Mean of empty slice
+  return np.nanmean(np.stack(arrs), 0) if len(arrs) > 1 else arrs[0]
+      описательно: CLS L 51.6  CLS U 95.7  TW0 L 54.5  TW3 L 98.7  TW3 U 98.8  UN0 L 51.1  UN3 L 50.2  UN3 U 71.5
+  ViT-Tiny условие 2: L(R0) 51.9  L(R3) 59.0 [58.5; 59.7]  ΔL +7.15 [+6.42; +7.90]  U(R0) 96.4  U(R3) 93.4  g0 44.5 → g1 34.4  случайные L/U(R3): 50.1/50.9, 50.4/49.9, 50.4/49.6  → «малый прирост из мест (< M); «левый» читается»
+      описательно: CLS L 51.6  CLS U 95.5  TW0 L 54.4  TW3 L 98.8  TW3 U 98.9  UN0 L 50.8  UN3 L 50.2  UN3 U 70.3
+  ViT-Tiny условие 3: L(R0) 52.5  L(R3) 58.9 [58.3; 59.5]  ΔL +6.39 [+5.51; +7.26]  U(R0) 53.6  U(R3) 62.1  g0 1.0 → g1 3.2  случайные L/U(R3): 50.1/50.9, 50.4/49.9, 50.4/49.6  → «малый прирост из мест (< M); «левый» читается»
+      описательно: CLS L 51.9  CLS U 52.5  TW0 L 53.2  TW3 L 98.7  TW3 U 98.8  UN0 L 50.7  UN3 L 50.1  UN3 U 50.4
+  ViT-Tiny условие 6: L(R0) 93.0  L(R3) 94.9 [94.3; 95.5]  ΔL +1.89 [+1.51; +2.25]  U(R0) 90.0  U(R3) 88.8  g0 -3.0 → g1 -6.1  случайные L/U(R3): 50.1/50.9, 50.4/49.9, 50.4/49.6  → «малый прирост из мест (< M); «левый» читается»
+      описательно: CLS L 94.8  CLS U 92.5  TW0 L 92.8  TW3 L 98.7  TW3 U 98.9  UN0 L 86.7  UN3 L 84.8  UN3 U 67.4
+  ViT-Tiny условие 7: L(R0) 50.5  L(R3) 51.0 [50.4; 51.5]  ΔL +0.46 [-0.17; +1.07]  U(R0) 92.2  U(R3) 89.2  g0 41.7 → g1 38.3  случайные L/U(R3): 50.1/50.9, 50.4/49.9, 50.4/49.6  → «не в местах; «левый» не читается»
+      описательно: CLS L 50.7  CLS U 93.9  TW0 L 51.9  TW3 L 98.8  TW3 U 98.8  UN0 L 50.2  UN3 L 50.1  UN3 U 66.2
+  ViT-Tiny условие 8: L(R0) 95.7  L(R3) 92.0 [91.4; 92.5]  ΔL -3.75 [-4.19; -3.26]  U(R0) 52.6  U(R3) 58.1  g0 -43.1 → g1 -33.9  случайные L/U(R3): 50.1/50.9, 50.4/49.9, 50.4/49.6  → «не в местах; «левый» читается»
+      описательно: CLS L 95.2  CLS U 52.6  TW0 L 97.4  TW3 L 98.7  TW3 U 98.8  UN0 L 86.7  UN3 L 71.0  UN3 U 50.0
+
+Правило PT2 (контрасты §4 по R3):
+  (i) c1 − c3, «верхний» (пары): +31.57 [+30.84; +32.37] → «сохраняется»
+  (ii) c6 − c7, «левый» (пары): +43.94 [+43.15; +44.74] → «сохраняется»
+  (iii) c8: L − U (разные наборы): +33.88 [+32.97; +34.73] → «сохраняется»
+  (iv) c1: U − L (разные наборы): +35.04 [+34.31; +35.78] → «сохраняется»
+
+Правило PT3 (большие сети, M = 10 п.п.):
+  DINO ViT-B/16: L(R0) 74.0  L(R3) 86.7 [85.7; 87.7]  ΔL +12.70 [+11.35; +13.98]  U(R0) 94.2  U(R3) 91.3  g0 20.2 → g1 4.6  случайные L/U(R3): 49.9/51.1  → «сторона хранится в местах токенов; «левый» читается»
+      описательно: CLS L 74.3  CLS U 94.9  TW0 L 76.0  TW3 L 99.1  TW3 U 99.4  UN0 L 56.7  UN3 L 54.8  UN3 U 60.4
+      R1 (только сетка, как в P): «левый» 85.1
+  CLIP ViT-B/16: L(R0) 73.1  L(R3) 78.8 [77.7; 79.8]  ΔL +5.70 [+4.20; +7.12]  U(R0) 83.7  U(R3) 84.5  g0 10.6 → g1 5.6  случайные L/U(R3): 50.0/49.9  → «малый прирост из мест (< M); «левый» читается»
+      описательно: CLS L 76.6  CLS U 84.4  TW0 L 84.3  TW3 L 99.1  TW3 U 99.2  UN0 L 62.6  UN3 L 55.9  UN3 U 58.6
+      R1 (только сетка, как в P): «левый» 75.8
+  DINOv2-B/14: L(R0) 72.6  L(R3) 75.2 [74.1; 76.3]  ΔL +2.65 [+1.37; +3.92]  U(R0) 83.3  U(R3) 78.0  g0 10.7 → g1 2.8  случайные L/U(R3): 50.1/50.3  → «малый прирост из мест (< M); «левый» читается»
+      описательно: CLS L 78.0  CLS U 89.0  TW0 L 75.4  TW3 L 92.5  TW3 U 94.7  UN0 L 57.3  UN3 L 52.8  UN3 U 55.5
+      R1 (только сетка, как в P): «левый» 72.7
+  DINOv2-reg-B/14: L(R0) 72.7  L(R3) 75.4 [74.4; 76.5]  ΔL +2.67 [+1.40; +4.03]  U(R0) 85.2  U(R3) 79.2  g0 12.5 → g1 3.8  случайные L/U(R3): 50.2/50.2  → «малый прирост из мест (< M); «левый» читается»
+      описательно: CLS L 73.2  CLS U 89.1  TW0 L 74.2  TW3 L 92.9  TW3 U 93.7  UN0 L 56.1  UN3 L 51.2  UN3 U 55.5
+      R1 (только сетка, как в P): «левый» 73.6
+
+PT4 (описательно): DINOv2 с регистрами − без, «левый» R3: +0.12 [-1.25; +1.43]
+
+→ pt_probe.csv, pt_rules.csv, pt_scores/
